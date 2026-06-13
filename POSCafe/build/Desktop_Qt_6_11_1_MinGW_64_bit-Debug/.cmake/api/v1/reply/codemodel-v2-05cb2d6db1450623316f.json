@@ -1,0 +1,79 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-e38f637b28a4984f22b3.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "POSCafe",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "POSCafe::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-POSCafe-Debug-587c605bcec1cfbb556d.json",
+					"name" : "POSCafe",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "POSCafe_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-POSCafe_autogen-Debug-c85aa1d35ca879d7984a.json",
+					"name" : "POSCafe_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "POSCafe_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-POSCafe_autogen_timestamp_deps-Debug-ea4b703d13e79cab6565.json",
+					"name" : "POSCafe_autogen_timestamp_deps",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/Users/tabiz/Documents/RAJA/SMT 4/PBO/POSCafeQt/POSCafe/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug",
+		"source" : "C:/Users/tabiz/Documents/RAJA/SMT 4/PBO/POSCafeQt/POSCafe"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

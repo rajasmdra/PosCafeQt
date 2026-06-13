@@ -1,0 +1,3 @@
+# Hashes of file build rules.
+809fd1ecdf5a4ff9040dcd67352a3da9 CMakeFiles/POSCafe_autogen
+e53c6e55cf261ddd43863282d1d69c50 POSCafe_autogen/timestamp
